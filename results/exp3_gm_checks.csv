@@ -1,0 +1,5 @@
+eta,ask,bid,spread,spread_formula,spread_ok,pi_I,pi_N,pi_M,subsidy,subsidy_expected,subsidy_ok,executed_wedge,wedge_eq_piM,single_price_residual,sp_ne_piM,weighted_zero_sum
+0.0,1.25,0.75,0.5,0.5,True,0.25,-0.25,-0.0,0.0,0.0,True,-0.0,True,-0.0,True,True
+0.1,1.2,0.8,0.3999999999999999,0.4,True,0.3,-0.2,-0.05,0.05,0.05,True,-0.050000000000000086,True,-0.09000000000000001,True,True
+0.25,1.125,0.875,0.25,0.25,True,0.375,-0.125,-0.125,0.125,0.125,True,-0.125,True,-0.1875,True,True
+0.5,1.0,1.0,0.0,0.0,True,0.5,-0.0,-0.25,0.25,0.25,True,-0.25,True,-0.25,False,True
